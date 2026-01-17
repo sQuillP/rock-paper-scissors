@@ -1,0 +1,11 @@
+#rock-paper-scissors {
+  height: 100vh;
+  width:100%;
+  display: block;
+  background:green
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
